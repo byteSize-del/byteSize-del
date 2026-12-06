@@ -70,15 +70,79 @@ I'm a student who learns by building. I like turning small ideas into working pr
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🐍 Contribution Snake
+## 🎮 Contribution Arcade
 
 <div align="center">
+
+My contribution graph, played as games. Every green square I earn becomes something to eat, shoot, or blast.
+
+**🐍 Snake**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/output/github-snake.svg"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/byteSize-del/byteSize-del/output/github-snake.svg"/>
 </picture>
+
+**👻 Pac-Man** (ghosts included)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/pacman-contribution-graph.svg"/>
+  <img alt="Pac-Man eating my contributions while ghosts chase" src="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/pacman-contribution-graph.svg"/>
+</picture>
+
+**🚀 Galaga**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/galaga-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/galaga-contribution-graph.svg"/>
+  <img alt="Galaga ship shooting my contributions" src="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/galaga-contribution-graph.svg"/>
+</picture>
+
+<br/>
+
+<sub>More games, click to watch 👇</sub>
+
+<details>
+<summary><b>🧱 Breakout</b></summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/breakout-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/breakout-contribution-graph.svg"/>
+  <img alt="Breakout game on my contributions" src="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/breakout-contribution-graph.svg"/>
+</picture>
+</details>
+
+<details>
+<summary><b>🫧 Puzzle Bobble</b></summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/puzzle-bobble-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/puzzle-bobble-contribution-graph.svg"/>
+  <img alt="Puzzle Bobble game on my contributions" src="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/puzzle-bobble-contribution-graph.svg"/>
+</picture>
+</details>
+
+<details>
+<summary><b>💣 Bomberman</b></summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/bomberman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/bomberman-contribution-graph.svg"/>
+  <img alt="Bomberman game on my contributions" src="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/bomberman-contribution-graph.svg"/>
+</picture>
+</details>
+
+<details>
+<summary><b>💠 Minesweeper</b></summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/minesweeper-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/minesweeper-contribution-graph.svg"/>
+  <img alt="Minesweeper game on my contributions" src="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/minesweeper-contribution-graph.svg"/>
+</picture>
+</details>
 
 </div>
 
