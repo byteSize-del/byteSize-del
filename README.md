@@ -32,7 +32,10 @@
 
 ## 📊 GitHub Stats
 
-<div align="center"> <img height="180" src="./profile/stats.svg" alt="GitHub stats"/> <img height="180" src="./profile/top-langs.svg" alt="Top languages"/> <img src="https://streak-stats.demolab.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/> </div>
+<div align="center"> <img height="180" src="./profile/stats.svg" alt="GitHub stats"/> 
+  <img height="180" src="./profile/top-langs.svg" alt="Top languages"/> 
+  <img src="https://streak-stats.demolab.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/> 
+</div>
 
 ## 📈 Contribution Activity
 
