@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/header.svg" alt="Animated header" width="100%"/>
+<img src="header.svg" alt="Animated header" width="100%"/>
 
 <br/>
 
