@@ -6,9 +6,9 @@
 
 <br/>
 
-<a href="https://github.com/YOUR_USERNAME"><img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views"/></a>
-<a href="https://github.com/YOUR_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=0ea5e9" alt="Followers"/></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/byteSize-del"><img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views"/></a>
+<a href="https://github.com/byteSize-del?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=0ea5e9" alt="Followers"/></a>
+<!-- <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> -->
 
 </div>
 
