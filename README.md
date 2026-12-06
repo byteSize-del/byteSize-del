@@ -34,10 +34,10 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=byteSize-del&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=byteSize-del&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/>
 
 </div>
 
