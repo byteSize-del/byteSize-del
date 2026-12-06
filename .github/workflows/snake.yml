@@ -2,17 +2,24 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # every 12 hours
-  workflow_dispatch:          # lets you run it manually
+    - cron: "17 0 * * *"        # daily; off-peak minute avoids delayed runs
+  workflow_dispatch:             # manual "Run workflow" button
   push:
     branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"   # re-run only when this file changes
 
 permissions:
-  contents: write
+  contents: write                # needed to push the output branch
+
+concurrency:
+  group: snake
+  cancel-in-progress: true       # never run two at once
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
@@ -22,10 +29,11 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Push to the output branch
+      - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
+          keep_history: false     # output branch stays a single commit
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
