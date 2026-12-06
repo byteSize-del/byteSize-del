@@ -78,7 +78,7 @@ I'm a student who learns by building. I like turning small ideas into working pr
 
 <br/><br/>
 
-<a href="https://bytesize-del.github.io/byteSize-del/galaga/">
+<a href="https://bytesize-del.github.io/galaga/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/galaga-contribution-graph-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteSize-del/byteSize-del/arcade/galaga-contribution-graph.svg"/>
