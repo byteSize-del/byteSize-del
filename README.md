@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://github.com/byteSize-del"><img src="https://komarev.com/ghpvc/?username=byteSize-del&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views"/></a>
-<a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://sahil-sayyed-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/byteSize-del?tab=followers"><img src="https://img.shields.io/github/followers/byteSize-del?style=for-the-badge&logo=github&color=0ea5e9" alt="Followers"/></a>
 
 </div>
