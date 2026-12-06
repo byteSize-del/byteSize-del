@@ -1,14 +1,14 @@
-<!-- Replace every YOUR_USERNAME and YOUR NAME before committing -->
+<!-- Edit the About, tech stack and contact links below before committing -->
 
 <div align="center">
 
-<img src="header.svg" alt="Animated header" width="100%"/>
+<img src="./assets/header.svg" alt="Animated header" width="100%"/>
 
 <br/>
 
 <a href="https://github.com/byteSize-del"><img src="https://komarev.com/ghpvc/?username=byteSize-del&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views"/></a>
 <a href="https://github.com/byteSize-del?tab=followers"><img src="https://img.shields.io/github/followers/byteSize-del?style=for-the-badge&logo=github&color=0ea5e9" alt="Followers"/></a>
-<!-- <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> -->
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 </div>
 
@@ -32,16 +32,12 @@
 
 ## 📊 GitHub Stats
 
-<div align="center"> <img height="180" src="./profile/stats.svg" alt="GitHub stats"/> 
-  <img height="180" src="./profile/top-langs.svg" alt="Top languages"/> 
-  <img src="https://streak-stats.demolab.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/> 
-</div>
-
-## 📈 Contribution Activity
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Activity graph" width="100%"/>
+<img height="180" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="180" src="./profile/top-langs.svg" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/>
 
 </div>
 
@@ -61,9 +57,9 @@
 
 <div align="center">
 
-<a href="mailto:sahil.dev.me@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<!-- <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a> -->
-<a href="https://sahil-sayyed-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
+<a href="https://YOUR_SITE.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
 <br/><br/>
 
