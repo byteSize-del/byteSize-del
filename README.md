@@ -1,8 +1,8 @@
-<!-- Edit the About, tech stack and contact links below before committing -->
+<!-- Edit the About, goals and contact links before committing -->
 
 <div align="center">
 
-<img src="header.svg" alt="Animated header" width="100%"/>
+<img src="./assets/header.svg" alt="Animated header" width="100%"/>
 
 <br/>
 
@@ -11,34 +11,40 @@
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on **YOUR PROJECT**
-- 🌱 Learning **Rust, System Design, AI/ML**
-- 🤝 Looking to collaborate on **open-source projects**
-- 💬 Ask me about **YOUR EXPERTISE**
-- ⚡ Fun fact: **I debug with print statements and I'm not sorry**
+- 🎓 Student exploring **software development**
+- 🔭 Currently building **YOUR PROJECT**
+- 🌱 Learning **YOUR CURRENT FOCUS** (e.g. Python, web dev, data structures)
+- 🎯 Goal for 2027: **YOUR GOAL** (e.g. ship 3 projects, land an internship)
+- ⚡ Fun fact: **YOUR FUN FACT**
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,express,mongodb,postgres,docker,git,linux,aws&perline=6" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,linux&perline=8" alt="Tech stack"/>
 
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180" src="profile/stats.svg" alt="GitHub stats"/>
-<img height="180" src="profile/top-langs.svg" alt="Top languages"/>
+<img height="180" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="180" src="./profile/top-langs.svg" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/>
 
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🐍 Contribution Snake
 
@@ -52,16 +58,16 @@
 
 </div>
 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 ## 📫 Let's Connect
 
 <div align="center">
 
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-<a href="https://YOUR_SITE.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:sahil.dev.me@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=120&section=footer" width="100%" alt="Footer wave"/>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by"/>
 
 </div>
