@@ -36,14 +36,14 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img height="180" src="./profile/stats.svg" alt="GitHub stats"/>
-<img height="180" src="./profile/top-langs.svg" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats"/>
-
+ 
+<img src="./profile/stats.svg" width="48%" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com/?user=byteSize-del&theme=tokyonight&hide_border=true&background=0d1117" width="48%" alt="Streak stats"/>
+<br/>
+<img src="./profile/top-langs.svg" width="48%" alt="Top languages"/>
+ 
 </div>
-
+ 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🐍 Contribution Snake
