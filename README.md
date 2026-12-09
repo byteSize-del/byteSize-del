@@ -42,7 +42,7 @@ I'm a student who learns by building. I like turning small ideas into working pr
 
 **Learning next**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind,ts&perline=6" alt="Technologies I'm learning"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,tailwind,ts&perline=6" alt="Technologies I'm learning"/>
 
 </div>
 
