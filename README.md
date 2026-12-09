@@ -36,7 +36,7 @@ I'm a student who learns by building. I like turning small ideas into working pr
 
 **Using now**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,linux&perline=8" alt="Current tech stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,rust,java,c,cpp,react,npm,mysql,supabase,git,github,vscode,linux&perline=8" alt="Current tech stack"/>
 
 <br/><br/>
 
