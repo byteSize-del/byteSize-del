@@ -74,7 +74,7 @@ I'm a student who learns by building. I like turning small ideas into working pr
 
 <div align="center">
 
-<a href="https://bytesize-del.github.io/byteSize-del/galaga/"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20PLAY%20GALAGA-Click%20to%20play-be123c?style=for-the-badge" alt="Play Galaga"/></a>
+<a href="https://bytesize-del.github.io/galaga/"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20PLAY%20GALAGA-Click%20to%20play-be123c?style=for-the-badge" alt="Play Galaga"/></a>
 
 <br/><br/>
 
